@@ -7,10 +7,69 @@
     <link rel="stylesheet" href="./styles/style.css">
 </head>
 <body>
-    <header> </header>
     <main>
-        <section>
-            <h1>Homework №_</h1>
+        <section class="container">
+            <h1 class="main-title">Форма з використанням псевдоелементів</h1>
+            <form action="" class="costom-form">
+                <h2 class="secondary-title">
+                    Якась форма, 
+                    <br>
+                    яка щось робить:
+                </h2>
+                <fieldset class="fieldset">
+                    <legend>
+                        Виберіть один з варіантів
+                    </legend>
+                    <p>
+                        <label class="label radio-group">
+                            <input type="radio" name="variant" value="1">
+                            <span class="pseudo"></span>
+                            Перший
+                        </label>
+                    </p>
+                    <p>
+                        <label class="label radio-group">
+                            <input type="radio" name="variant" value="2">
+                            <span class="pseudo"></span>
+                            Другий
+                        </label>
+                    </p>
+                    <p>
+                        <label class="label radio-group">
+                            <input type="radio" name="variant" value="3">
+                            <span class="pseudo"></span>
+                            Третій
+                        </label>
+                    </p>
+                </fieldset>
+                <fieldset class="fieldset">
+                    <legend>
+                        Виберіть додаткові варіант
+                    </legend>
+                    <p>
+                        <label class="label checkbox-group type-1">
+                            <input type="checkbox" name="additional" value="some">
+                            <span class="pseudo"></span>
+                            Якийсь варіант відповіді
+                        </label>
+                    </p>
+                    <p>
+                        <label class="label checkbox-group type-2">
+                            <input type="checkbox" name="additional" value="other">
+                            <span class="pseudo"></span>
+                            Інший варіант відповіді
+                        </label>
+                    </p>
+                    <p>
+                        <label class="label checkbox-group type-3">
+                            <input type="checkbox" name="additional" value="more">
+                            <span class="pseudo"></span>
+                            Ще варіант відповіді
+                        </label>
+                    </p>
+                </fieldset>
+                <button type="submit" class="btn">Send</button>
+            </form>
         </section>
     </main>  
     <footer> </footer> 
