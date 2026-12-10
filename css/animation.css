@@ -1,0 +1,214 @@
+/* Небо */
+.container {
+    animation: skyChange 30s linear infinite;
+}
+
+/* Сонце */
+.sun {
+    position: absolute;
+    z-index: 2;
+    animation: sunMove 30s linear infinite;
+}
+
+/* Хмаринки */
+.cloud {
+    position: absolute;
+    z-index: 3;
+    animation: cloudMove 24s linear infinite;
+}
+
+.cloud_1 {
+    top: 20%;
+    animation-duration: 24s;
+}
+
+.cloud_2 {
+    top: 38%;
+    animation-duration: 32s;
+    animation-delay: -12s;
+}
+
+.cloud_3 {
+    top: 12%;
+    animation-duration: 38s;
+    animation-delay: -20s;
+}
+
+/* Гори */
+.mount,
+.mount::before,
+.mount::after {
+    animation: mountainLight 30s linear infinite;
+}
+
+/* Трава */
+.container::after {
+    animation: grassLight 30s linear infinite;
+}
+
+/* =========================
+   KEYFRAMES
+   ========================= */
+
+/* Рух сонця */
+@keyframes sunMove {
+    0% {
+        left: -10%;
+        top: 55%;
+        opacity: 1;
+    }
+    25% {
+        left: 22%;
+        top: 15%;
+    }
+    50% {
+        left: 45%;
+        top: 5%;
+    }
+    75% {
+        left: 68%;
+        top: 15%;
+    }
+    100% {
+        left: 100%;
+        top: 55%;
+        opacity: 1;
+    }
+}
+
+/* Рух хмар */
+@keyframes cloudMove {
+    from {
+        transform: translateX(-25vw);
+    }
+    to {
+        transform: translateX(100vw);
+    }
+}
+
+@keyframes skyChange {
+    /* Світанок */
+    0% {
+        background: linear-gradient(
+            to bottom,
+            #405c91 0%,
+            #9bc9e8 100%
+        );
+    }
+
+    /* Ранок */
+    25% {
+        background: linear-gradient(
+            to bottom,
+            #367dbb 0%,
+            #b5e2f5 100%
+        );
+    }
+
+    /* Полудень */
+    50% {
+        background: linear-gradient(
+            to bottom,
+            #1766ad 0%,
+            #87ceeb 100%
+        );
+    }
+
+    /* Вечір */
+    75% {
+        background: linear-gradient(
+            to bottom,
+            #52749e 0%,
+            #f3bd9a 100%
+        );
+    }
+
+    /* Захід сонця */
+    90% {
+        background: linear-gradient(
+            to bottom,
+            #263b59 0%,
+            #bd806e 100%
+        );
+    }
+
+    /* Новий світанок */
+    100% {
+        background: linear-gradient(
+            to bottom,
+            #405c91 0%,
+            #9bc9e8 100%
+        );
+    }
+}
+
+/* Рух освітлення на горах */
+@keyframes mountainLight {
+    0% {
+        background: linear-gradient(
+            135deg,
+            #ffffff 0%,
+            #aaaaaa 35%,
+            #333333 100%
+        );
+    }
+    25% {
+        background: linear-gradient(
+            90deg,
+            #ffffff 0%,
+            #aaaaaa 35%,
+            #333333 100%
+        );
+    }
+    50% {
+        background: linear-gradient(
+            45deg,
+            #ffffff 0%,
+            #aaaaaa 35%,
+            #333333 100%
+        );
+    }
+    75% {
+        background: linear-gradient(
+            90deg,
+            #ffffff 0%,
+            #aaaaaa 35%,
+            #333333 100%
+        );
+    }
+    100% {
+        background: linear-gradient(
+            135deg,
+            #ffffff 0%,
+            #aaaaaa 35%,
+            #333333 100%
+        );
+    }
+}
+
+/* Зміна освітлення трави */
+@keyframes grassLight {
+    0% {
+        background-color: #39752b;
+    }
+
+    25% {
+        background-color: #62b844;
+    }
+
+    50% {
+        background-color: #8bd45c;
+    }
+
+    75% {
+        background-color: #55923b;
+    }
+
+    90% {
+        background-color: #183b20;
+    }
+
+    100% {
+        background-color: #39752b;
+    }
+}
